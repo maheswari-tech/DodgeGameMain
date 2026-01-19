@@ -6,7 +6,7 @@ const GameBoard = ({ onGameOver }) => {
   const [score, setScore] = useState(0);
   const gameLoopRef = useRef();
 
-  // Move Logic
+  
   const moveLeft = () => setPlayerPos(p => Math.max(5, p - 8));
   const moveRight = () => setPlayerPos(p => Math.min(95, p + 8));
 
@@ -23,12 +23,11 @@ const GameBoard = ({ onGameOver }) => {
     const update = () => {
       setEnemies(prev => {
         const newEnemies = prev
-          .map(en => ({ ...en, top: en.top + 1.5 })) // Falling speed
+          .map(en => ({ ...en, top: en.top + 1.5 })) 
           .filter(en => en.top < 105);
 
-        // Collision Check
         newEnemies.forEach(en => {
-          // If enemy is at player's height and horizontally close
+          
           if (en.top > 85 && en.top < 92 && Math.abs(en.left - playerPos) < 7) {
             onGameOver(Math.floor(score / 10));
           }
@@ -38,7 +37,6 @@ const GameBoard = ({ onGameOver }) => {
 
       setScore(s => s + 1);
 
-      // Spawn new enemy
       if (Math.random() > 0.96) {
         setEnemies(prev => [...prev, { 
           left: Math.random() * 90, 
