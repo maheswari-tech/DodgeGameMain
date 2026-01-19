@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+Crazy Dodger is a fast-paced, 2D arcade-style web game built with React. The goal is simple: survive as long as possible by dodging falling obstacles while the game speed increases!
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🚀 Live Demo
+https://dodge-game-main.vercel.app/ 
 
-## Available Scripts
+✨ Features
+Dynamic Spawning: Enemies spawn at random horizontal positions to keep the game unpredictable.
 
-In the project directory, you can run:
+Responsive Controls: Fully playable via Keyboard (Arrow Keys) and Touch/Mouse (on-screen buttons for mobile).
 
-### `npm start`
+Collision Engine: Real-time physics-based collision detection using a 60fps game loop.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Mobile Friendly: Optimized layout that scales to any screen size.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🛠️ Tech Stack
+Frontend: React.js
 
-### `npm test`
+Styling: CSS3 (Flexbox & Absolute Positioning)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+State Management: React Hooks (useState, useEffect, useRef)
 
-### `npm run build`
+Deployment: Vercel
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+💻 Installation & Local Setup
+To run this game on your own machine:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Clone the repository:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Bash
 
-### `npm run eject`
+git clone https://github.com/maheswari-tech/dodgegame.git
+Navigate into the project directory:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Bash
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+cd dodgegame
+Install dependencies:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Bash
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+npm install
+Start the development server:
 
-## Learn More
+Bash
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm start
+The game will open at http://localhost:3000.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+🕹️ How to Play
+Click "PLAY NOW" to start.
 
-### Code Splitting
+Move Left: Use the Left Arrow key or tap the LEFT button.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Move Right: Use the Right Arrow key or tap the RIGHT button.
 
-### Analyzing the Bundle Size
+Objective: Avoid the falling red circles. If they touch your neon square, the game is over!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+📜 Future Roadmap
+[ ] Add a Global High Score leaderboard.
 
-### Making a Progressive Web App
+[ ] Implement "Power-ups" (Slow-motion, Shields).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+[ ] Add sound effects and background music.
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[ ] Different difficulty levels (Easy, Medium, Crazy).
